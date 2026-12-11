@@ -1,0 +1,20 @@
+
+Name: Dr. Arun Kumar
+Department: Cardiology
+Specialization: Heart Diseases
+
+Name: Dr. Priya Sharma
+Department: Neurology
+Specialization: Brain and Nervous System
+
+Name: Dr. Ravi Kumar
+Department: Orthopedics
+Specialization: Bone and Joint Diseases
+
+Name: Dr. Meena Devi
+Department: Pediatrics
+Specialization: Child Healthcare
+
+Name: Dr. Suresh Raj
+Department: General Medicine
+Specialization: General Health Problems

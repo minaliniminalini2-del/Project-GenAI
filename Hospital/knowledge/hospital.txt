@@ -1,0 +1,23 @@
+
+WELCOME TO CITY CARE HOSPITAL
+
+City Care Hospital is a multi-speciality hospital.
+
+HOSPITAL DEPARTMENTS
+
+1. Cardiology
+Cardiology department provides heart-related consultation.
+
+2. Neurology
+Neurology department provides brain and nervous system consultation.
+
+3. Orthopedics
+Orthopedics department provides bone and joint consultation.
+
+4. Pediatrics
+Pediatrics department provides healthcare services for children.
+
+5. Dermatology
+Dermatology department provides skin-related consultation.
+
+
